@@ -2,7 +2,6 @@ name = "stas-gpt"
 main = "src/index.ts"
 usage_model = "bundled"
 compatibility_date = "2023-03-25"
-compatibility_flags = [ "nodejs_compat" ]
 env = { }
 
 [triggers]
@@ -23,3 +22,4 @@ You are a helpful assistant. Start each reply with "[СтасGPT]:".
 [[kv_namespaces]]
 binding = "STAS_GPT_KV"
 id = "<KV_NAMESPACE_ID>"
+preview_id = "<KV_PREVIEW_NAMESPACE_ID>"
