@@ -12,9 +12,15 @@ OPENAI_MODEL = "gpt-3.5-turbo-0301"
 VK_CONFIRMATION_CODE = "<VK_CONFIRMATION_CODE>"
 VK_API_VERSION = "5.131"
 VK_MESSAGE_HISTORY_LIMIT = 20
+BOT_ID = 0
 OPENAI_API_URL = "https://api.openai.com/v1/chat/completions"
 BOT_MENTION = "@stasgpt"
 RESPONSE_SUBSTRING = "[СтасGPT]:"
+ERROR_MESSAGE_STRING = """
+Упс...
+Произошла ошибка ¯\\_(ツ)_/¯
+Обратись к <BOT_MENTION> чтоб пофиксил!
+"""
 OPENAI_CHAT_SYSTEM_MESSAGE = """
 You are a helpful assistant. Start each reply with "[СтасGPT]:".
 """
